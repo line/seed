@@ -32,6 +32,32 @@
       "note": "vpal is a GPOS width feature and must never substitute glyphs. Before the fix it replaced proportional punctuation with fullwidth forms (! -> uniFF01)."
     },
     {
+      "input": "「",
+      "expectation": "uni300C=0@-500,0+500",
+      "features": { "halt": true },
+      "note": "halt moves the opening bracket and sets its horizontal advance to half an em."
+    },
+    {
+      "input": "Ｍ",
+      "expectation": "uniFF2D=0@50,0+1100",
+      "features": { "palt": true },
+      "note": "palt applies the original proportional placement and advance to the fullwidth M."
+    },
+    {
+      "input": "「",
+      "direction": "ttb",
+      "expectation": "uniFE41=0@-500,-432+0,-500",
+      "features": { "vhal": true },
+      "note": "vhal moves the vertical bracket selected by vert and sets its vertical advance to half an em."
+    },
+    {
+      "input": "ｊ",
+      "direction": "ttb",
+      "expectation": "uniFF4A=0@-500,-932+0,-1020",
+      "features": { "vpal": true },
+      "note": "vpal applies the original proportional vertical advance to the fullwidth j."
+    },
+    {
       "input": "亜医囲営駅円塩",
       "expectation": "uni4E9E|uni91AB|uni570D|uni71DF|uni9A5B|uni5713|uni9E7D",
       "features": { "trad": true },
