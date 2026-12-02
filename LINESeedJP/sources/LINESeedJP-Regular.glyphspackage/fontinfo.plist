@@ -12779,6 +12779,332 @@ language NLD;
 lookup SUB_21;
 ";
 tag = ordn;
+},
+{
+code = "# Width adjustments from the 2024-11-05 LINE Seed JP desktop fonts.
+script DFLT;
+language dflt;
+lookup halt_spacing {
+	pos [anglebracketleft blacklenticularbracketleft braceleft.full bracketleft.full
+		cornerbracketleft dblanglebracketleft parenleft.full quotedblleft.full
+		quotedoubleprimeReversed quoteleft.full tortoiseshellbracketleft whitecornerbracketleft] <-500 0 -500 0>;
+	pos [anglebracketright blacklenticularbracketright braceright.full bracketright.full
+		comma-han comma.full cornerbracketright dblanglebracketright degree.full
+		lowquotedoubleprime minute.full parenright.full period-han period.full
+		quotedblright.full quoteright.full second.full tortoiseshellbracketright
+		whitecornerbracketright] <0 0 -500 0>;
+	pos [colon.full dot-kata exclam.full semicolon.full] <-250 0 -500 0>;
+} halt_spacing;
+script cyrl;
+language dflt;
+lookup halt_spacing;
+script grek;
+language dflt;
+lookup halt_spacing;
+script hani;
+language dflt;
+lookup halt_spacing;
+script kana;
+language dflt;
+lookup halt_spacing;
+script latn;
+language dflt;
+lookup halt_spacing;
+";
+tag = halt;
+},
+{
+code = "script DFLT;
+language dflt;
+lookup palt_spacing {
+	pos [A.full N.full a-kata close-han e-kata ke-hira n-hira na-kata ro-kata so-hira su-hira
+		ta-hira ti-kata we-kata wi-kata yu-kata] <-25 0 -50 0>;
+	pos B.full <-75 0 -160 0>;
+	pos C.full <0 0 -55 0>;
+	pos [D.full hi-hira ka-hira ke-kata o-kata] <0 0 -25 0>;
+	pos E.full <-85 0 -230 0>;
+	pos F.full <-95 0 -230 0>;
+	pos [H.full U.full V.full Y.full ma-hira me-kata ne-kata ni-kata su-kata uni76EE uni8C78
+		yen.full] <-35 0 -70 0>;
+	pos [I.full i.full l.full] <-275 0 -550 0>;
+	pos J.full <-105 0 -300 0>;
+	pos [K.full X.full postalmark so-kata uni8096 uni81EA wa-kata yo-hira zero.full] <-45 0 -90 0>;
+	pos L.full <-125 0 -270 0>;
+	pos [M.full W.full] <50 0 100 0>;
+	pos [P.full tusmall-hira] <-95 0 -170 0>;
+	pos R.full <-75 0 -110 0>;
+	pos S.full <-125 0 -240 0>;
+	pos [T.full asmall-kata dollar.full e.full h.full o.full] <-95 0 -190 0>;
+	pos [Z.full ri-hira] <-75 0 -150 0>;
+	pos [a.full n.full x.full yosmall-hira] <-105 0 -210 0>;
+	pos anglebracketleft <-475 0 -480 0>;
+	pos anglebracketright <0 0 -475 0>;
+	pos [asmall-hira yasmall-hira] <-65 0 -140 0>;
+	pos [b.full five.full ri-kata u.full] <-95 0 -180 0>;
+	pos [ba-hira bo-hira pa-hira po-hira] <-35 0 -30 0>;
+	pos [bi-hira pi-hira ze-hira] <0 0 10 0>;
+	pos [bi-kata pi-kata] <-95 0 -100 0>;
+	pos [blacklenticularbracketleft braceleft.full cornerbracketleft whitecornerbracketleft] <-455 0 -460 0>;
+	pos [blacklenticularbracketright braceright.full cornerbracketright
+		whitecornerbracketright] <0 0 -455 0>;
+	pos bracketleft.full <-435 0 -440 0>;
+	pos [bracketright.full copyright.full registered.full] <0 0 -435 0>;
+	pos [bu-kata go-hira pu-kata] <-65 0 -70 0>;
+	pos [c.full yasmall-kata] <-105 0 -220 0>;
+	pos [cent.full wasmall-kata yusmall-kata] <-105 0 -200 0>;
+	pos [colon.full semicolon.full] <-265 0 -530 0>;
+	pos [comma-han period-han] <0 0 -315 0>;
+	pos [comma.full degree.full lowquotedoubleprime minute.full period.full quoteright.full
+		semivoiced-kana voiced-kana] <0 0 -515 0>;
+	pos [d.full kasmall-kata sterling.full] <-75 0 -180 0>;
+	pos [da-hira de-hira de-kata di-kata ga-kata gi-kata gu-kata tu-hira ve-kata vi-kata
+		yu-hira] <-25 0 -30 0>;
+	pos dblanglebracketleft <-375 0 -380 0>;
+	pos dblanglebracketright <0 0 -375 0>;
+	pos [di-hira va-kata] <-55 0 -60 0>;
+	pos dittomark <-55 0 -140 0>;
+	pos [do-hira vo-kata] <-75 0 -80 0>;
+	pos do-kata <-135 0 -160 0>;
+	pos dot-kata <-205 0 -410 0>;
+	pos [du-hira ge-hira] <-25 -10 0 0>;
+	pos [du-kata ha-hira ho-hira vu-hira zu-kata] <-35 0 -40 0>;
+	pos [eight.full esmall-hira esmall-kata g.full nine.full p.full] <-85 0 -170 0>;
+	pos exclam.full <-225 0 -450 0>;
+	pos f.full <-205 0 -360 0>;
+	pos four.full <-35 0 -130 0>;
+	pos ga-hira <0 0 20 0>;
+	pos gi-hira <-35 0 -20 0>;
+	pos [go-kata vu-kata zo-kata] <-45 0 -50 0>;
+	pos gu-hira <-85 0 -60 0>;
+	pos hi-kata <-95 0 -160 0>;
+	pos [hu-kata two.full] <-65 0 -120 0>;
+	pos i-kata <-35 0 -90 0>;
+	pos [ismall-hira u-hira uni723F] <-35 0 -100 0>;
+	pos ismall-kata <-95 0 -210 0>;
+	pos iteration-hira <-145 0 -250 0>;
+	pos [iteration-kata yosmall-kata] <-135 0 -240 0>;
+	pos [iterationmark-han se-kata si-kata ta-kata ya-kata] <0 0 -35 0>;
+	pos j.full <-115 0 -350 0>;
+	pos k.full <-95 0 -200 0>;
+	pos [ka-kata ki-kata ku-kata ma-kata ni-hira ru-hira te-kata] <-25 0 -60 0>;
+	pos kasmall-hira <-35 0 -110 0>;
+	pos kesmall-hira <-55 0 -120 0>;
+	pos [kesmall-kata q.full] <-75 0 -170 0>;
+	pos [ki-hira mo-hira tu-kata] <-35 0 -80 0>;
+	pos [ko-hira ra-kata uni65E5] <-65 0 -130 0>;
+	pos [ko-kata wo-hira] <-45 0 -80 0>;
+	pos [ku-hira osmall-kata question.full] <-85 0 -190 0>;
+	pos m.full <40 0 80 0>;
+	pos [mi-kata no-kata] <-55 0 -130 0>;
+	pos [mo-kata te-hira] <-25 0 -70 0>;
+	pos n-kata <-55 0 -80 0>;
+	pos nu-kata <-65 0 -110 0>;
+	pos one.full <-145 0 -360 0>;
+	pos osmall-hira <-85 0 -140 0>;
+	pos parenleft.full <-425 0 -430 0>;
+	pos parenright.full <0 0 -425 0>;
+	pos quotedblleft.full <-415 0 -420 0>;
+	pos [quotedblright.full second.full] <0 0 -415 0>;
+	pos [quotedoubleprimeReversed quoteleft.full] <-515 0 -520 0>;
+	pos [r.full uni4E85] <-195 0 -410 0>;
+	pos ra-hira <-95 0 -150 0>;
+	pos [re-kata si-hira zi-hira] <-65 0 -100 0>;
+	pos [ro-hira uni6708] <0 0 -45 0>;
+	pos [s.full z.full] <-165 0 -330 0>;
+	pos [sa-hira u-kata] <-45 0 -100 0>;
+	pos seven.full <-115 0 -210 0>;
+	pos [six.full yusmall-hira] <-85 0 -160 0>;
+	pos t.full <-185 0 -380 0>;
+	pos three.full <-75 0 -130 0>;
+	pos ti-hira <-55 0 -90 0>;
+	pos to-hira <-75 0 -140 0>;
+	pos to-kata <-135 0 -180 0>;
+	pos tortoiseshellbracketleft <-405 0 -410 0>;
+	pos tortoiseshellbracketright <0 0 -405 0>;
+	pos tusmall-kata <-85 0 -180 0>;
+	pos uni4E36 <-195 0 -350 0>;
+	pos [uni4E3F usmall-kata] <-135 0 -250 0>;
+	pos uni51AB <-135 0 -370 0>;
+	pos uni535C <-155 0 -190 0>;
+	pos uni5369 <-165 0 -310 0>;
+	pos [uni5F61 wi-hira] <-35 0 -60 0>;
+	pos uni5F73 <-105 0 -250 0>;
+	pos usmall-hira <-75 0 -190 0>;
+	pos v.full <-125 0 -250 0>;
+	pos voicediteration-hira <-145 0 -190 0>;
+	pos voicediteration-kata <-135 0 -170 0>;
+	pos w.full <20 0 40 0>;
+	pos wasmall-hira <-65 0 -150 0>;
+	pos we-hira <-45 0 -70 0>;
+	pos wo-kata <-55 0 -100 0>;
+	pos y.full <-125 0 -230 0>;
+	pos yo-kata <-75 0 -120 0>;
+	pos za-hira <-45 0 -40 0>;
+	pos [zo-hira zu-hira] <-25 0 -20 0>;
+} palt_spacing;
+script cyrl;
+language dflt;
+lookup palt_spacing;
+script grek;
+language dflt;
+lookup palt_spacing;
+script hani;
+language dflt;
+lookup palt_spacing;
+script kana;
+language dflt;
+lookup palt_spacing;
+script latn;
+language dflt;
+lookup palt_spacing;
+";
+tag = palt;
+},
+{
+code = "script DFLT;
+language dflt;
+lookup vhal_spacing {
+	pos [anglebracketleft.vert blacklenticularbracketleft.vert braceleft.full.vert
+		bracketleft.full.vert cornerbracketleft.vert dblanglebracketleft.vert degree.full.vert
+		minute.full.vert parenleft.full.vert quotedblbase.full quotedbltopleft
+		quotedoubleprimeReversed.full.vert quotetopleft quotetopright second.full.vert
+		tortoiseshellbracketleft.vert whitecornerbracketleft.vert] <0 500 0 -500>;
+	pos [anglebracketright.vert blacklenticularbracketright.vert braceright.full.vert
+		bracketright.full.vert comma-han.vert comma.full.vert cornerbracketright.vert
+		dblanglebracketright.vert lowquotedoubleprime.full.vert parenright.full.vert
+		period-han.vert period.full.vert quotebottomleft quotebottomright quotedblbottomleft
+		quotedblbottomright tortoiseshellbracketright.vert whitecornerbracketright.vert] <0 0 0 -500>;
+	pos dot-kata <0 250 0 -500>;
+} vhal_spacing;
+script cyrl;
+language dflt;
+lookup vhal_spacing;
+script grek;
+language dflt;
+lookup vhal_spacing;
+script hani;
+language dflt;
+lookup vhal_spacing;
+script kana;
+language dflt;
+lookup vhal_spacing;
+script latn;
+language dflt;
+lookup vhal_spacing;
+";
+tag = vhal;
+},
+{
+code = "script DFLT;
+language dflt;
+lookup vpal_spacing {
+	pos [a-kata hi-kata] <0 55 0 -85>;
+	pos [a.full c.full e.full m.full n.full o.full p.full q.full r.full s.full u.full v.full
+		w.full x.full y.full z.full] <0 195 0 -195>;
+	pos [anglebracketleft.vert parenleft.full.vert] <0 455 0 -455>;
+	pos [anglebracketright.vert parenright.full.vert] <0 0 0 -455>;
+	pos [asmall-hira.vert ismall-kata.vert] <0 85 0 -165>;
+	pos asmall-kata.vert <0 105 0 -185>;
+	pos [ba-hira bo-hira bu-hira go-hira pa-hira] <0 -10 0 -15>;
+	pos [ba-kata pa-kata ve-kata] <0 0 0 -75>;
+	pos [be-hira kasmall-kata.vert kesmall-kata.vert osmall-hira.vert pe-hira
+		usmall-kata.vert wasmall-hira.vert] <0 75 0 -145>;
+	pos [be-kata ko-kata pe-kata su-kata] <0 75 0 -125>;
+	pos [bi-hira gi-hira za-hira ze-hira] <0 -10 0 10>;
+	pos [bi-kata bu-kata de-kata ga-kata pi-kata pu-kata va-kata yen.full za-kata ze-kata
+		zo-kata] <0 0 0 -35>;
+	pos [blacklenticularbracketleft.vert bracketleft.full.vert tortoiseshellbracketleft.vert] <0 435 0 -435>;
+	pos [blacklenticularbracketright.vert bracketright.full.vert copyright.full
+		registered.full tortoiseshellbracketright.vert] <0 0 0 -435>;
+	pos [bo-kata da-kata di-hira do-hira do-kata ga-hira ge-kata gi-kata gu-kata ka-hira
+		ku-kata o-kata po-hira po-kata ti-hira u-kata vi-kata vo-kata vu-hira vu-kata zi-kata
+		zu-hira] <0 0 0 -25>;
+	pos braceleft.full.vert <0 475 0 -475>;
+	pos braceright.full.vert <0 0 0 -475>;
+	pos [cent.full du-kata postalmark] <0 0 0 -45>;
+	pos comma-han.vert <0 0 0 -495>;
+	pos [comma.full.vert lowquotedoubleprime.full.vert period.full.vert quotebottomleft
+		quotebottomright quotedblbottomleft quotedblbottomright] <0 0 0 -515>;
+	pos [cornerbracketleft.vert whitecornerbracketleft.vert] <0 405 0 -405>;
+	pos [cornerbracketright.vert whitecornerbracketright.vert] <0 0 0 -405>;
+	pos dblanglebracketleft.vert <0 395 0 -395>;
+	pos dblanglebracketright.vert <0 0 0 -395>;
+	pos [de-hira mi-kata si-kata te-hira wo-kata] <0 55 0 -75>;
+	pos [degree.full.vert minute.full.vert quotedblbase.full quotedbltopleft
+		quotedoubleprimeReversed.full.vert quotetopleft quotetopright second.full.vert
+		semivoiced-kana.vert voiced-kana.vert] <0 515 0 -515>;
+	pos [di-kata ha-hira ho-hira ke-hira me-hira n-hira nu-hira ra-kata ti-kata yo-hira] <0 35 0 -55>;
+	pos dittomark <0 95 0 -195>;
+	pos dot-kata <0 205 0 -405>;
+	pos du-hira <0 -20 0 -30>;
+	pos [e-kata ha-kata he-hira kesmall-hira.vert] <0 95 0 -165>;
+	pos esmall-hira.vert <0 45 0 -105>;
+	pos esmall-kata.vert <0 125 0 -215>;
+	pos g.full <0 195 0 -175>;
+	pos ge-hira <0 -20 0 5>;
+	pos [go-kata zu-kata] <0 0 0 -55>;
+	pos he-kata <0 115 0 -165>;
+	pos [hi-hira ko-hira me-kata no-hira no-kata wi-hira] <0 45 0 -65>;
+	pos [ho-kata hu-hira i-kata ke-kata ki-kata ma-hira ne-kata pu-hira ra-hira su-hira
+		ta-kata to-hira to-kata wa-hira wi-kata] <0 25 0 -45>;
+	pos hu-kata <0 75 0 -105>;
+	pos [i-hira mo-kata ni-hira re-kata se-kata te-kata wa-kata] <0 45 0 -75>;
+	pos ismall-hira.vert <0 115 0 -205>;
+	pos iteration-hira <0 85 0 -195>;
+	pos iteration-kata <0 105 0 -225>;
+	pos [iterationmark-han mu-hira ne-hira re-hira ri-hira ri-kata se-hira si-hira so-hira
+		we-hira wo-hira yu-hira zi-hira zo-hira] <0 25 0 -25>;
+	pos j.full <0 0 0 20>;
+	pos ka-kata <0 25 0 -55>;
+	pos kasmall-hira.vert <0 75 0 -155>;
+	pos ma-kata <0 85 0 -105>;
+	pos [mi-hira mo-hira ro-hira uni56DB] <0 35 0 -35>;
+	pos mu-kata <0 45 0 -95>;
+	pos n-kata <0 55 0 -95>;
+	pos [na-kata prolonged-kana.vert sa-kata so-kata] <0 35 0 -65>;
+	pos [ni-kata we-kata] <0 85 0 -145>;
+	pos nu-kata <0 65 0 -85>;
+	pos osmall-kata.vert <0 65 0 -125>;
+	pos period-han.vert <0 0 0 -505>;
+	pos ro-kata <0 75 0 -115>;
+	pos [ru-hira t.full] <0 45 0 -45>;
+	pos [ru-kata usmall-hira.vert] <0 55 0 -105>;
+	pos [tu-hira yu-kata] <0 95 0 -145>;
+	pos tu-kata <0 45 0 -85>;
+	pos tusmall-hira.vert <0 155 0 -245>;
+	pos [tusmall-kata.vert yosmall-hira.vert] <0 85 0 -155>;
+	pos uni4E00 <0 115 0 -285>;
+	pos uni4E36 <0 55 0 -185>;
+	pos uni4EA0 <0 115 0 -375>;
+	pos uni5196 <0 155 0 -455>;
+	pos uni5B80 <0 125 0 -425>;
+	pos voicediteration-hira <0 25 0 -135>;
+	pos voicediteration-kata <0 35 0 -155>;
+	pos wasmall-kata.vert <0 105 0 -155>;
+	pos yasmall-hira.vert <0 65 0 -115>;
+	pos yasmall-kata.vert <0 55 0 -125>;
+	pos yo-kata <0 65 0 -105>;
+	pos yosmall-kata.vert <0 95 0 -155>;
+	pos yusmall-hira.vert <0 85 0 -135>;
+	pos yusmall-kata.vert <0 125 0 -205>;
+} vpal_spacing;
+script cyrl;
+language dflt;
+lookup vpal_spacing;
+script grek;
+language dflt;
+lookup vpal_spacing;
+script hani;
+language dflt;
+lookup vpal_spacing;
+script kana;
+language dflt;
+lookup vpal_spacing;
+script latn;
+language dflt;
+lookup vpal_spacing;
+";
+tag = vpal;
 }
 );
 fontMaster = (
